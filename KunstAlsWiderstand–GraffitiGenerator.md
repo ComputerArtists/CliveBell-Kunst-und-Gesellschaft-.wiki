@@ -47,3 +47,43 @@ Das Werk lädt ein, spielerisch zu experimentieren – und dabei die politische 
   - Geräusche (Rasseln der Spraydose, Zischen)
 
 Dieses Stück beweist: Widerstand kann schön, einfach und ansteckend sein.
+
+Street-Art:
+
+[Larissa Kikol Keith Haring – Zwischen Graffiti, Street-Art und ...](https://www.museum-folkwang.de/sites/default/files/document/Vortrag_Larissa_Kikol_Keith_Haring.pdf)
+
+[Street Art](https://www.rosalux.de/fileadmin/ls_sh/dokumente/veranstaltungen_2010/reclaimStreet_masterarbeit_gabbert.pdf)
+
+[Graffiti und Street Art | Oliver Lanz](http://www.oliverlanz.com/wordpress/wp-content/uploads/2011/09/Graffiti-und-Street-Art.pdf)
+
+Graffiti:
+
+[Wie alles anfing - KIT - IKB - Karlsruher Institut für Technologie](https://kg.ikb.kit.edu/jehle/downloads/Papenbrock_Kikol_Graffiti%20NOW.pdf)
+
+[GraffITI - Deutscher Bildungsserver](https://www.bildungsserver.de/BVAuG/Inhalte_Graffiti.pdf)
+
+[Schul-Graffiti](https://www.schule-bw.de/faecher-und-schularten/musische-faecher/kunst/unterricht-materialien-und-medien/online-materialien/schul-graffiti-online.pdf)
+
+Bekannte Graffiti Künstler:
+
+[Berühmte Graffiti-Künstler: 7 Ikonen der Street-Art entdecken](https://www.kunstloft.de/magazin/beruehmte-graffiti-kuenstler/?srsltid=AfmBOopEkMnPkVqJH60SMmTiwHus-WmWaM2udkMuUEWkKuiKd4o6tOR6)
+
+[Die 10 berühmtesten Graffiti-Künstler - Singulart](https://www.singulart.com/blog/de/2023/10/21/10-meist-beruehmte-graffiti-kuenstler/?srsltid=AfmBOor48LwIj4HAzAZ0exNSGEBW0u8lcW240VfpmeiVQOr_KTlhfKz6)
+
+[Liste von Graffiti- und Streetart-Künstlern - Wikipedia](https://de.wikipedia.org/wiki/Liste_von_Graffiti-_und_Streetart-K%C3%BCnstlern)
+
+Die Straße in der Kunst:
+
+[Street Life. Die Straße in der Kunst von Kirchner bis Streuli - art-in.de](https://www.art-in.de/ausstellung.php?id=8399)
+
+[Die Kunst der Straße - Kunst im öffentlichen Raum Frankfurt](https://www.kunst-im-oeffentlichen-raum-frankfurt.de/fileupload/dateien/Graffiti__Street_Art_18_final.pdf)
+
+[10325 Urban Art: Von der Straße in den Kunstunterricht - Buecher.de](https://bilder.buecher.de/zusatz/42/42950/42950648_lese_1.pdf)
+
+Graffiti und Joseph Beuys:
+
+[Kunstfreiheit und Sachbeschädigung - KUR - Kunst und Recht](https://kur.quotus.org/data/article/5597/pdf/2_19_6.pdf)
+
+[Masterarbeit.pdf - KiDokS](https://kidoks.bsz-bw.de/files/5195/Masterarbeit.pdf)
+
+[Graffiti und Street-Art als Sachbeschädigung im ... - Diplomarbeit](https://unipub.uni-graz.at/obvugrhs/content/titleinfo/8292294/full.pdf)
