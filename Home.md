@@ -56,7 +56,7 @@ Ein digitaler Spraydosen-Simulator. Du malst mit der Maus freie Linien, drückst
 - **Leertaste** = Graffiti sprühen
 - **Rechtsklick** = Leinwand löschen
 
-## 4. Kapitalismus & Konsum – Der endlose Kreislauf
+## 4. [Kapitalismus & Konsum – Der endlose Kreislauf](Kapitalismus&Konsum–DerEndloseKreislauf)
 
 **Thema:** Die hypnotische Wiederholung des Konsumkarussells im Kapitalismus.
 
