@@ -39,7 +39,7 @@ Eine stilisierte Ansicht der Arktis mit weißen Eisbergen vor blauem Himmel. Je 
 - Maus nach rechts = mehr Konsum = schnelleres Schmelzen
 - Maus nach links = geringerer Konsum = langsameres Schmelzen
 
-## 3. Kunst als Widerstand – Graffiti Generator
+## 3. [Kunst als Widerstand – Graffiti Generator](KunstAlsWiderstand–GraffitiGenerator)
 
 **Thema:** Straßenkunst als Akt des Widerstands und der Selbstermächtigung.
 
