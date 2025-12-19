@@ -4,7 +4,7 @@ Welcome to the CliveBell-Kunst-und-Gesellschaft- wiki!
 
 Eine Reihe interaktiver und generativer Processing-Skripte, die gesellschaftskritische Themen visuell und spielerisch erforschen. Alle Skripte sind für Processing 4 (Java-Modus) geschrieben und laufen auch in p5.js mit minimalen Anpassungen.
 
-## 1. [Social Media Echo Chamber](Social Media Echo Chamber)
+## 1. [Social Media Echo Chamber](SocialMediaEchoChamber)
 
 **Thema:** Filterblasen, Algorithmus-gesteuerte Polarisierung und die Verbreitung von Desinformation in sozialen Medien.
 
