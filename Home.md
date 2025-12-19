@@ -24,7 +24,7 @@ Hunderte farbiger, pulsierender Blasen schweben durch den Raum. Ähnliche Farben
 - Bewege die Maus, um Blasen zu stören
 - Drücke **S**, um einen Screenshot zu speichern
 
-## 2. Klimawandel – Konsumgesellschaft
+## 2. [Klimawandel – Konsumgesellschaft](Klimawandel–Konsumgesellschaft)
 
 **Thema:** Die direkte Verbindung zwischen individuellem Konsumverhalten und dem Schmelzen der Polkappen.
 
