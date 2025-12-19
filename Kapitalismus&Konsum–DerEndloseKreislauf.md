@@ -46,3 +46,43 @@ Das Werk funktioniert am besten, wenn man es einfach laufen lässt und sich der 
   - Interaktion: Mausgeschwindigkeit beeinflusst Rotationsgeschwindigkeit
 
 Dieses Stück zeigt: Manchmal reicht eine einfache Schleife, um ein ganzes System zu entlarven.
+
+Hypnotische Kunst:
+
+[prof-guenter-hole_-die-therapeutische-hypnose.pdf](https://dgh-hypnose.de/cms-files/prof-guenter-hole_-die-therapeutische-hypnose.pdf)
+
+[OPERATION ABSTRAKTION - ediss.sub.hamburg](https://ediss.sub.uni-hamburg.de/bitstream/ediss/10207/1/1.%20HFBK%20Operation%20Abstraktion%20-%20Van%20der%20Made%20Band%201%20-%20Diss.pdf)
+
+[IMAGINATION & KUNST - siMONA Ledl](https://www.simonaledl.com/wp-content/uploads/2023/08/Diplomarbeit_Ledl-Simona.pdf)
+
+Minimal Art:
+
+[Minimal Art (Taschen Basic Art) by Daniel Marzona) 920196 | PDF](https://www.scribd.com/document/626721646/Minimal-Art-Taschen-Basic-Art-by-Daniel-Marzona-920196-Z-lib-org)
+
+[VOM HADERN DER KUNSTKRITIK MIT DER MINIMAL ART](https://ojs.ub.rub.de/index.php/GA2/article/download/8373/7719/4613)
+
+[Fokus 02 Minimal Art, Concept Art, Land Art, Arte Povera - basis wien](https://www.basis-wien.at/avdt/pdf/075/00061771.pdf)
+
+Minimal Art Bauhaus:
+
+[The Influence of Bauhaus "Minimalist" Style on Contemporary Art ...](https://www.researchgate.net/publication/387388732_The_Influence_of_Bauhaus_Minimalist_Style_on_Contemporary_Art_Production_and_Consumption)
+
+[Architecture MINIMALISM AND BAUHAUS | PDF - Scribd](https://www.scribd.com/document/770363855/Architecture-MINIMALISM-AND-BAUHAUS)
+
+[Style Guide der Bauhaus-Universität Weimar](https://www.uni-weimar.de/fileadmin/user/uni/zentrale_einrichtungen/uk_kommunikation/Manuals/2020_Style_Guide_Barrierefrei.pdf)
+
+Konsumkapitalismus:
+
+[Aufstieg und Elend des Konsumkapitalismus - OPUS](https://opus4.kobv.de/opus4-Fromm/frontdoor/deliver/index/docId/27442/file/Bierhoff_B_2016.pdf)
+
+[Die Macht des Konsumismus - unipub - Universität Graz](https://unipub.uni-graz.at/obvugrhs/download/pdf/234082)
+
+[Konsumgesellschaft und der postmoderne Konsument](https://d-nb.info/1294903632/34)
+
+Konsumkapitalismus Joseph Beuys:
+
+[Marcel Duchamp und die Verweigerung der Arbeit - transversal texts](https://transversal.at/media/pdf/lazzarato-duchamp.pdf)
+
+[Bildung statt Fanatismus - Bernd Lederer](https://berndlederer.at/wp-content/uploads/2020/06/Bildung-statt-Fanatismus-Buch-1.pdf)
+
+[Ökologie von rechts - Von der deutschen Nationalromantik bis zur AfD](https://www.boell-bw.de/de/2021/11/04/oekologie-von-rechts)
