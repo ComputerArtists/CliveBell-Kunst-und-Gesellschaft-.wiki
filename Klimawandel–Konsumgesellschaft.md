@@ -42,3 +42,43 @@ Das Werk lädt dazu ein, länger zu verweilen und verschiedene „Konsum-Level�
   - Mehrere Eisregionen (Arktis + Antarktis + Gletscher)
 
 Dieses Stück zeigt: Manchmal braucht es keine komplexe Simulation, um eine existenzielle Wahrheit sichtbar zu machen.
+
+Klimawandel:
+
+[Klimawandel 2021: Eine Zusammenfassung für alle](https://www.ipcc.ch/report/ar6/wg1/downloads/outreach/IPCC_AR6_WGI_SummaryForAll_German.pdf)
+
+[Climate Change - Klimawandel in Deutschland - Umweltbundesamt](https://www.umweltbundesamt.de/sites/default/files/medien/publikation/long/2947.pdf)
+
+[Der Klimawandel: verstehen und handeln](https://klimawandel-schule.de/sites/default/files/2023-10/10-2023_stmuv_handbuch-klimawandel_a4.pdf)
+
+Klimawandel und Kunst:
+
+[Kunst im Klimawandel - Umweltbundesamt](https://www.umweltbundesamt.de/sites/default/files/medien/press/pd09-015_kunst_im_klimawandel.pdf)
+
+[Kunst in Zeiten des Klimawandels - Internationale Politik](https://internationalepolitik.de/system/files/article_pdfs/IP_10_Greffrath.pdf)
+
+[Kunst in Zeiten des Klimawandels - Internationale Politik](https://internationalepolitik.de/system/files/article_pdfs/IP_10_Greffrath.pdf)
+
+Konsum:
+
+[Konsum 2030 –Konsumtrends für den Handel von morgen - PwC](https://www.pwc.de/de/handel-und-konsumguter/pwc-studie-future-of-retail-teil-1.pdf)
+
+[Nachhaltiger Konsum](https://hlz.hessen.de/fileadmin/user_upload/PDF/Publikationsreihen/Schriftenreihe_Nachhaltigkeit/HLZ-Broschuere_Nachhaltigkeit_Band_3_2019.pdf)
+
+[Faktencheck Nachhaltiger Konsum](https://denkwerkstatt-konsum.umweltbundesamt.de/sites/default/files/bildungsmaterial/Faktencheck%20nachhaltiger%20Konsum.pdf)
+
+Konsum und Kunst:
+
+[Kunst zum Konsum - Verbraucherforschung NRW](https://www.verbraucherforschung.nrw/sites/default/files/2020-03/bzv11-05-Scorzin-Kunst-zum-Konsum.pdf)
+
+[Konsumästhetik zwischen Kunst, Kritik und Kennerschaft](https://shop.verbraucherzentrale.de/media/a0/57/5f/1743493670/Beitrge%20zur%20Verbraucherforschung%20Band%2011%20-%20Konsumsthetik.pdf?ts=1743493670)
+
+[Zur diskursiven Dialektik des Trivialen in Kunst und Kommerz](https://edoc.ub.uni-muenchen.de/9745/1/Dengler_Sarah.pdf)
+
+Konsum und Joseph Beuys:
+
+[Kosmopolitische Übungen mit Joseph Beuys Jeder Mensch ist ein ...](https://www.kunstsammlung.de/press/Begleitheft_Jeder_Mensch_ist_ein_K%C3%BCnstler.pdf)
+
+[Die Produktion der Konsumgesellschaft - OAPEN Library](https://library.oapen.org/bitstream/id/9ee6b6c9-9eb7-46ae-9a2b-bbce25bda269/9783839449097.pdf)
+
+[Ottmar Hörl - JOSEPH BEUYS.100](https://www.ottmar-hoerl.de/028artm26_OttmarHoerlindexeditorialcover.pdf)
